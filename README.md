@@ -123,6 +123,6 @@ This is an academic data analysis and machine learning project. The models are d
 
 ## Author
 
-**Malala Andrianoelisoa**  
-Master's Student in Artificial Intelligence & Big Data
+**Iangotiana Noro Malala Andrianoelisoa**  
+AI & Big Data Student | Aspiring Data Analyst & Data Scientist
 
